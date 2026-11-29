@@ -47,7 +47,7 @@ ORGANIZAÇÃO DOS CÓDIGOS (Codigos/)
 ## Links de entrega
 
 - [Jogo no Unity Play](https://play.unity.com/en/games/b77e4fd4-175e-416a-b6f9-e74c4c350685/prova-invasao-zumbi-chapada)
-- [Vídeo de gameplay no YouTube](https://youtu.be/GB_lX6Vtml8)
+- [Vídeo de gameplay no YouTube](https://youtu.be/tl72oLgVacM)
 
 ## Como funciona o jogo
 
