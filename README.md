@@ -110,11 +110,11 @@ Os itens respeitam os limites máximos: se a munição ou a vida já estiver che
 
 **Passo a passo**
 
-1. Copie a pasta `InvasaoZumbi` para dentro de `Assets`.
-2. Abra a cena `Assets/InvasaoZumbi/Cenas/Fase1` e aperte **Play**.
+1. Copie a pasta `Prova-PJ-2026.2-Invasao-Zumbi-1-main` para dentro de `Assets`.
+2. Abra a cena `Prova-PJ-2026.2-Invasao-Zumbi-1-main\Prova\Cenas` e aperte **Play**.
 
 > [!IMPORTANT]
-> Não jogue a `MainScene`: ela é a cena original do pack. A fase do jogo é a `Fase1`.
+> Não jogue a `SampleScene`: ela é a cena vazia. A fase do jogo é a `Fase1`.
 
 ## Organização dos códigos
 
