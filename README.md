@@ -35,7 +35,7 @@ ORGANIZAÇÃO DOS CÓDIGOS (Codigos/)
 - Interface: TelasDoJogo.cs
 - Ferramentas: AnimacaoSprites.cs, ConjuntoDeAnimacoes.cs, CameraSegue.cs, Entrada.cs, CriadorDeSprites.cs, Sons.cs
 <img width="1679" height="643" alt="image" src="https://github.com/user-attachments/assets/da0eabe7-8a69-4fe0-b6c1-8f612906a945" />
->>>>>>> ba38638c8f196cfa17ae1efc3a033f80729c4fa8
+>>>>>>> 
 
 - [Links de entrega](#links-de-entrega)
 - [Como funciona o jogo](#como-funciona-o-jogo)
