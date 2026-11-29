@@ -1,7 +1,7 @@
 # Invasão Zumbi — Chapada Diamantina
 
-<!-- Banner do jogo: descomente a linha abaixo e ajuste o caminho da imagem.
-![Banner do jogo Invasão Zumbi](imagens/banner.png)
+<img width="1672" height="941" alt="zumbi-rural-3" src="https://github.com/user-attachments/assets/a9d8b504-0916-4631-b2c1-2e1c5a84f520" />
+
 -->
 
 Jogo 2D de ação e sobrevivência, visto de cima, feito na Unity 6 com C#.
@@ -111,16 +111,14 @@ Os itens respeitam os limites máximos: se a munição ou a vida já estiver che
 **Passo a passo**
 
 1. Copie a pasta `InvasaoZumbi` para dentro de `Assets`.
-2. No menu da Unity, clique em **Invasão Zumbi → Montar jogo completo**.
-3. Abra a cena `Assets/InvasaoZumbi/Cenas/Fase1` e aperte **Play**.
+2. Abra a cena `Assets/InvasaoZumbi/Cenas/Fase1` e aperte **Play**.
 
 > [!IMPORTANT]
 > Não jogue a `MainScene`: ela é a cena original do pack. A fase do jogo é a `Fase1`.
 
 ## Organização dos códigos
 
-Todo o código que roda durante o jogo fica na pasta `Codigos/`. A pasta `Setup/` serve apenas para montar a fase.
-
+Todo o código que roda durante o jogo fica na pasta `Codigos/`. 
 ```text
 Codigos/
 ├── Jogador/
