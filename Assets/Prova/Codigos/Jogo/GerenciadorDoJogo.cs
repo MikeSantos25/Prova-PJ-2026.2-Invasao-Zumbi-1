@@ -9,7 +9,7 @@ public class GerenciadorDoJogo : MonoBehaviour
 
     public enum Estado { Menu, Jogando, Fim }
 
-    [Header("Ligações (o montador do setup preenche sozinho)")]
+    [Header("Ligações ")]
     public GameObject jogador;
     public Transform helicoptero;
     public ConjuntoDeAnimacoes conjuntoCapitao;   

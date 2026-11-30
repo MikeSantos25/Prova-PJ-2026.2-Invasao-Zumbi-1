@@ -7,8 +7,8 @@ public class TiroJogador : MonoBehaviour
     public SpriteRenderer claraoDoTiro;  
     public Sprite[] quadrosDoClarao;     
 
-    public int municaoAtual = 60;       
-    public int municaoMaxima = 150;     
+    public int municaoAtual = 80;       
+    public int municaoMaxima = 160;     
     public float intervaloEntreTiros = 0.22f;   
 
     [HideInInspector] public Vector2 direcaoDoTiro = Vector2.right;
